@@ -1,0 +1,44 @@
+feature,mean_abs_shap
+num__fico_range_low,0.3282287359025353
+num__annual_inc,0.25656841194041874
+num__inq_last_6mths,0.1355922247271982
+num__loan_amnt,0.11539321249702268
+num__revol_util,0.10724080565805057
+cat__purpose_credit_card,0.08734850759369803
+num__pub_rec,0.04425607587184851
+cat__purpose_small_business,0.04228942214710461
+num__revol_bal,0.038369186298500675
+cat__emp_length_Missing,0.0313331665756479
+cat__emp_length_10+ years,0.01919327494631601
+num__open_acc,0.0183787672085529
+cat__purpose_other,0.014395786574089603
+num__dti,0.011699737605868808
+num__total_acc,0.011697410705633012
+cat__purpose_major_purchase,0.0031859534593867813
+cat__home_ownership_RENT,0.002822642687387923
+num__delinq_2yrs,0.002254364880482989
+cat__purpose_debt_consolidation,0.0016493154578159192
+cat__purpose_moving,0.0013448606995578156
+cat__home_ownership_MORTGAGE,0.0010042265375934042
+cat__purpose_medical,0.0009500714895672605
+cat__purpose_renewable_energy,0.0008116600928641197
+cat__purpose_wedding,0.0007993307725998262
+cat__emp_length_7 years,0.0005036594730201829
+num__missingindicator_revol_util,0.00027920142708460317
+cat__emp_length_9 years,0.00018599460364323876
+cat__purpose_educational,0.00017576490256487757
+cat__home_ownership_OTHER,0.0001108918336107784
+cat__emp_length_6 years,0.0
+cat__home_ownership_OWN,0.0
+cat__emp_length_8 years,0.0
+cat__emp_length_4 years,0.0
+cat__emp_length_< 1 year,0.0
+cat__emp_length_5 years,0.0
+cat__purpose_vacation,0.0
+cat__emp_length_3 years,0.0
+cat__emp_length_2 years,0.0
+cat__emp_length_1 year,0.0
+cat__home_ownership_NONE,0.0
+cat__purpose_house,0.0
+cat__purpose_car,0.0
+cat__purpose_home_improvement,0.0

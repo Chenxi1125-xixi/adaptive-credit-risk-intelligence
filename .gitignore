@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+*.csv.gz
+*.parquet
+*.pt
+*.npz
+models/*.joblib
+models/scorer_metrics.csv
+.streamlit/secrets.toml
